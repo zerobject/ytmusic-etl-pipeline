@@ -1,0 +1,72 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 512" width="315" height="512" id="mcaf138__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#mcaf138__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#mcaf138__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#mcaf138__root .rect-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#mcaf138__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#mcaf138__root .arrow-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#mcaf138__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#mcaf138__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="mcaf138__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="mcaf138__node__n0" data-role="step">
+      <rect x="49" y="81" width="234" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="166" y="91" class="m-label t-label label-text" text-anchor="middle">Extract (src/extract.py)</text>
+    </g>
+    <g class="m-node shape inner" id="mcaf138__node__n1" data-role="step">
+      <rect x="32" y="213" width="268" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="166" y="223" class="m-label t-label label-text" text-anchor="middle">Transform (src/transform.py)</text>
+    </g>
+    <g class="m-node shape inner" id="mcaf138__node__n2" data-role="step">
+      <rect x="57.5" y="345" width="183" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="149" y="355" class="m-label t-label label-text" text-anchor="middle">Load (src/load.py)</text>
+    </g>
+    <g class="m-node shape inner" id="mcaf138__node__n3" data-role="step">
+      <rect x="15" y="477" width="285" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="157.5" y="487" class="m-label t-label label-text" text-anchor="middle">Quality Check (src/quality.py)</text>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__a0__n0__0" data-role="connector">
+      <line x1="136.25" y1="36" x2="136.25" y2="79.65" class="m-path arrow-line" marker-end="url(#mcaf138__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__n0__pt__0" data-role="connector">
+      <line x1="136.25" y1="101" x2="136.25" y2="122.65" class="m-path arrow-line" marker-end="url(#mcaf138__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__n0__a1__0" data-role="connector">
+      <line x1="136.25" y1="101" x2="136.25" y2="149.6" class="m-path arrow-line"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__a1__n1__0" data-role="connector">
+      <line x1="136.25" y1="164.4" x2="136.25" y2="211.65" class="m-path arrow-line" marker-end="url(#mcaf138__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__n1__pt__0" data-role="connector">
+      <line x1="136.25" y1="233" x2="136.25" y2="254.65" class="m-path arrow-line" marker-end="url(#mcaf138__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__n1__a2__0" data-role="connector">
+      <line x1="136.25" y1="233" x2="136.25" y2="281.6" class="m-path arrow-line"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__a2__n2__0" data-role="connector">
+      <line x1="136.25" y1="296.4" x2="136.25" y2="343.65" class="m-path arrow-line" marker-end="url(#mcaf138__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__n2__pt__0" data-role="connector">
+      <line x1="136.25" y1="365" x2="136.25" y2="386.65" class="m-path arrow-line" marker-end="url(#mcaf138__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__n2__a3__0" data-role="connector">
+      <line x1="136.25" y1="365" x2="136.25" y2="413.6" class="m-path arrow-line"/>
+    </g>
+    <g class="m-edge" id="mcaf138__edge__a3__n3__0" data-role="connector">
+      <line x1="136.25" y1="428.4" x2="136.25" y2="475.65" class="m-path arrow-line" marker-end="url(#mcaf138__mk-arrow)"/>
+    </g>
+    <g class="m-node m-note" id="mcaf138__note__a0" data-role="annotation">
+      <text x="64" y="25" class="m-label t-label annotation-text" text-anchor="start">YouTube Music API</text>
+    </g>
+    <g class="m-node m-note" id="mcaf138__note__a1" data-role="annotation">
+      <text x="64" y="157" class="m-label t-label annotation-text" text-anchor="start">MinIO: raw/*.json</text>
+    </g>
+    <g class="m-node m-note" id="mcaf138__note__a2" data-role="annotation">
+      <text x="30" y="289" class="m-label t-label annotation-text" text-anchor="start">MinIO: processed/*.parquet</text>
+    </g>
+    <g class="m-node m-note" id="mcaf138__note__a3" data-role="annotation">
+      <text x="38.5" y="421" class="m-label t-label annotation-text" text-anchor="start">PostgreSQL 18 (dwh_tracks)</text>
+    </g>
+  </g>
+</svg>

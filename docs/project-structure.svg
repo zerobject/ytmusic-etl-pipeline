@@ -1,0 +1,168 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 706.15 424" width="706.15" height="424" id="mce36a8__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#mce36a8__root{--m-text:#1f1f1f;--m-line:#545454;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#mce36a8__root.dark{--m-text:#e3e3e3;--m-line:#bfbfbf;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#mce36a8__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#mce36a8__root .annotation-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#mce36a8__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <g class="m-edge" id="mce36a8__edge__pt__a0__0" data-role="connector">
+      <line x1="15" y1="25" x2="32" y2="25" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a1__0" data-role="connector">
+      <line x1="49" y1="47" x2="66" y2="47" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a3__0" data-role="connector">
+      <line x1="15" y1="69" x2="32" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a4__0" data-role="connector">
+      <line x1="49" y1="91" x2="66" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a6__0" data-role="connector">
+      <line x1="15" y1="113" x2="32" y2="113" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a7__0" data-role="connector">
+      <line x1="49" y1="135" x2="66" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a9__0" data-role="connector">
+      <line x1="49" y1="157" x2="66" y2="157" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a11__0" data-role="connector">
+      <line x1="49" y1="179" x2="66" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a13__0" data-role="connector">
+      <line x1="49" y1="201" x2="66" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a15__0" data-role="connector">
+      <line x1="15" y1="223" x2="32" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a16__0" data-role="connector">
+      <line x1="49" y1="245" x2="66" y2="245" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a18__0" data-role="connector">
+      <line x1="49" y1="267" x2="66" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a20__0" data-role="connector">
+      <line x1="49" y1="289" x2="66" y2="289" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a22__0" data-role="connector">
+      <line x1="15" y1="311" x2="32" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a24__0" data-role="connector">
+      <line x1="15" y1="333" x2="32" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a26__0" data-role="connector">
+      <line x1="15" y1="355" x2="32" y2="355" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a28__0" data-role="connector">
+      <line x1="15" y1="377" x2="32" y2="377" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__a30__0" data-role="connector">
+      <line x1="15" y1="399" x2="32" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__pt__0" data-role="connector">
+      <line x1="15" y1="25" x2="15" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__pt__1" data-role="connector">
+      <line x1="49" y1="135" x2="49" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="mce36a8__edge__pt__pt__2" data-role="connector">
+      <line x1="49" y1="245" x2="49" y2="289" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a0" data-role="annotation">
+      <text x="44.75" y="25" class="m-label t-label annotation-text" text-anchor="start">dags/</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a1" data-role="annotation">
+      <text x="78.75" y="47" class="m-label t-label annotation-text" text-anchor="start">api_to_postgres_dag.py</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a2" data-role="annotation">
+      <text x="316.75" y="47" class="m-label t-label annotation-text" text-anchor="start"># Описание DAG для Apache Airflow</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a3" data-role="annotation">
+      <text x="44.75" y="69" class="m-label t-label annotation-text" text-anchor="start">docs/</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a4" data-role="annotation">
+      <text x="78.75" y="91" class="m-label t-label annotation-text" text-anchor="start">README-RU.md</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a5" data-role="annotation">
+      <text x="316.75" y="91" class="m-label t-label annotation-text" text-anchor="start"># Документация на русском языке</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a6" data-role="annotation">
+      <text x="44.75" y="113" class="m-label t-label annotation-text" text-anchor="start">src/</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a7" data-role="annotation">
+      <text x="78.75" y="135" class="m-label t-label annotation-text" text-anchor="start">extract.py</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a8" data-role="annotation">
+      <text x="316.75" y="135" class="m-label t-label annotation-text" text-anchor="start"># Извлечение данных из API в MinIO</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a9" data-role="annotation">
+      <text x="78.75" y="157" class="m-label t-label annotation-text" text-anchor="start">transform.py</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a10" data-role="annotation">
+      <text x="316.75" y="157" class="m-label t-label annotation-text" text-anchor="start"># Очистка, фильтрация и дедупликация</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a11" data-role="annotation">
+      <text x="78.75" y="179" class="m-label t-label annotation-text" text-anchor="start">load.py</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a12" data-role="annotation">
+      <text x="316.75" y="179" class="m-label t-label annotation-text" text-anchor="start"># Идемпотентная загрузка в PostgreSQL 18</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a13" data-role="annotation">
+      <text x="78.75" y="201" class="m-label t-label annotation-text" text-anchor="start">quality.py</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a14" data-role="annotation">
+      <text x="316.75" y="201" class="m-label t-label annotation-text" text-anchor="start"># Проверки качества данных в DWH</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a15" data-role="annotation">
+      <text x="44.75" y="223" class="m-label t-label annotation-text" text-anchor="start">tests/</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a16" data-role="annotation">
+      <text x="78.75" y="245" class="m-label t-label annotation-text" text-anchor="start">test_etl_unit.py</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a17" data-role="annotation">
+      <text x="316.75" y="245" class="m-label t-label annotation-text" text-anchor="start"># Модульные тесты (с моками)</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a18" data-role="annotation">
+      <text x="78.75" y="267" class="m-label t-label annotation-text" text-anchor="start">test_etl_integration.py</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a19" data-role="annotation">
+      <text x="316.75" y="267" class="m-label t-label annotation-text" text-anchor="start"># Интеграционные тесты (MinIO + PostgreSQL)</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a20" data-role="annotation">
+      <text x="78.75" y="289" class="m-label t-label annotation-text" text-anchor="start">test_etl_performance.py</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a21" data-role="annotation">
+      <text x="316.75" y="289" class="m-label t-label annotation-text" text-anchor="start"># Нагрузочное тестирование (100 000 записей)</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a22" data-role="annotation">
+      <text x="44.75" y="311" class="m-label t-label annotation-text" text-anchor="start">compose.yaml</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a23" data-role="annotation">
+      <text x="316.75" y="311" class="m-label t-label annotation-text" text-anchor="start"># Конфигурация сервисов Docker Compose</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a24" data-role="annotation">
+      <text x="44.75" y="333" class="m-label t-label annotation-text" text-anchor="start">Dockerfile</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a25" data-role="annotation">
+      <text x="316.75" y="333" class="m-label t-label annotation-text" text-anchor="start"># Сборка образа Airflow с окружением Python 3.15</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a26" data-role="annotation">
+      <text x="44.75" y="355" class="m-label t-label annotation-text" text-anchor="start">pyproject.toml</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a27" data-role="annotation">
+      <text x="316.75" y="355" class="m-label t-label annotation-text" text-anchor="start"># Настройки pytest</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a28" data-role="annotation">
+      <text x="44.75" y="377" class="m-label t-label annotation-text" text-anchor="start">requirements.txt</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a29" data-role="annotation">
+      <text x="316.75" y="377" class="m-label t-label annotation-text" text-anchor="start"># Зависимости Python</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a30" data-role="annotation">
+      <text x="44.75" y="399" class="m-label t-label annotation-text" text-anchor="start">.env.example</text>
+    </g>
+    <g class="m-node m-note" id="mce36a8__note__a31" data-role="annotation">
+      <text x="316.75" y="399" class="m-label t-label annotation-text" text-anchor="start"># Шаблон переменных окружения</text>
+    </g>
+  </g>
+</svg>
